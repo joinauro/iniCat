@@ -1,0 +1,92 @@
+iniCat PROPRIETARY FREEWARE LICENSE
+Version 1.0.0 — 2026
+
+Copyright © 2026 Lyashko A.V. / Ляшко Андрей Викторович.
+All rights reserved.
+
+IMPORTANT: This is a custom proprietary freeware license for the proprietary parts of iniCat. It is not an OSI-approved open-source license and does not grant access to the application's source code.
+
+1. RIGHTSHOLDER AND SCOPE
+
+The proprietary application code, original interface, original artwork and other original materials distributed as part of iniCat (the "Proprietary Components") are claimed by Andrey Lyashko (Ляшко Андрей Викторович; public copyright form: "Lyashko A.V.") to the extent that the relevant rights are legally held by him.
+
+This license applies only to the Proprietary Components. It does not replace, override or relicense third-party software, fonts, codecs, libraries or other materials included with or used by iniCat. Those components are governed by their own notices and licenses.
+
+2. FREE LICENSE TO USE
+
+Subject to these terms, the rightsholder grants you a free, limited, non-exclusive, non-transferable and non-sublicensable permission to download, install and run an unmodified official binary release of iniCat for personal or commercial purposes.
+
+For iniCat 1.0.0:
+- download and installation are free of charge;
+- all features included in this release are available without a subscription;
+- no per-export payment or paid activation is required;
+- you may use iniCat for personal projects, client work, advertising, monetized videos and other lawful commercial video projects.
+
+This permission concerns use of the application. It does not promise that every future product, service or release will have identical terms.
+
+3. YOUR PROJECTS AND OUTPUT
+
+You retain whatever rights you have in your own project files, original footage and exported videos. The rightsholder does not claim ownership of your independently created video content merely because you used iniCat to edit or export it.
+
+You are responsible for having the necessary rights and permissions for footage, music, images, fonts and other materials that you import or use.
+
+4. RESTRICTIONS ON THE PROPRIETARY COMPONENTS
+
+Unless the rightsholder gives prior written permission, and except to the extent a restriction is prohibited by applicable law or overridden by a third-party license, you may not:
+
+- sell, resell, rent, lease or commercially sublicense the Proprietary Components;
+- charge another person for access to or use of the Proprietary Components;
+- distribute modified, patched, repackaged or derivative builds of the Proprietary Components;
+- modify, adapt or create derivative works of the Proprietary Components;
+- publish or distribute a fork of the Proprietary Components;
+- remove, obscure or replace copyright, trademark or proprietary notices;
+- claim authorship or ownership of the Proprietary Components;
+- present an unofficial or modified build as an official iniCat release;
+- use proprietary portions of iniCat in another product without written permission.
+
+You may share a link to the official iniCat download or Releases page. This license does not authorize hosting unofficial mirrors or distributing copies of the installer or portable package from third-party locations.
+
+5. SOURCE CODE
+
+No source code for the Proprietary Components is provided under this license. No right to access, obtain, modify or redistribute that source code is granted.
+
+6. REVERSE ENGINEERING AND MANDATORY LEGAL RIGHTS
+
+No restriction in this license is intended to prohibit an act that applicable law does not permit the rightsholder to prohibit. This includes any mandatory statutory exceptions relating to interoperability, backup copies, observation, study, testing or decompilation.
+
+This section does not limit rights that a recipient receives under an applicable third-party license.
+
+7. THIRD-PARTY COMPONENTS
+
+iniCat includes or uses third-party components, including FFmpeg, Electron/Chromium-related components and separately licensed fonts. Such components are not claimed as the rightsholder's original work and are not licensed by this document.
+
+Where a third-party component is distributed under GPL, LGPL, MIT, BSD, OFL or another license, that component remains subject to its own license. If this document conflicts with a third-party license, the third-party license controls for that component.
+
+In particular, the FFmpeg build included with iniCat 1.0.0 is configured with GPL and version-3 options. See THIRD-PARTY-NOTICES.md and FFMPEG-CORRESPONDING-SOURCE.md for the relevant notices and source information. Nothing in this license removes rights granted under GPLv3 to the FFmpeg component.
+
+8. TERMINATION
+
+The permission granted by this license terminates if you materially breach these terms. Termination does not affect rights that cannot be terminated under applicable law or rights granted by third-party licenses.
+
+9. DISCLAIMER AND LIABILITY
+
+The application is provided "AS IS", to the maximum extent permitted by applicable law. The rightsholder makes no additional warranty that the application will meet every user's requirements or operate without interruption on every hardware or software configuration.
+
+Nothing in this license excludes or limits liability or consumer rights where such exclusion or limitation is prohibited by applicable law.
+
+10. NO TRANSFER OF OWNERSHIP
+
+This license grants permission to use the Proprietary Components under the conditions above. It does not sell or transfer copyright, ownership, title, source code or other proprietary rights to the user.
+
+11. CONTACT
+
+For permission requests or licensing questions:
+
+Andrey Lyashko (Ляшко Андрей Викторович)
+Email: JoinAuro@gmail.com
+
+12. APPLICABLE LAW
+
+No governing law or exclusive court is designated by this document. Mandatory rules of applicable law continue to apply. Any jurisdiction-specific legal terms should be added only after review by qualified counsel.
+
+END OF LICENSE
