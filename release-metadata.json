@@ -1,0 +1,24 @@
+{
+  "product": "iniCat",
+  "version": "1.0.0",
+  "releaseTag": "v1.0.0",
+  "platform": "Windows x64",
+  "buildId": "50723578827462162549ac0bdd081dee661129211449c1dc2b71aeeffe5eadbb",
+  "freezeManifestSha256": "a10cf6c9ab904d5c665b13b34def293b1c6fda64553e14a165c6136d7f4ff650",
+  "sourceTreeSha256": "4c4b8e7ae953473499a4d72a4afad99ac4ba6068a8aa4ca36f4bcb5521b74259",
+  "artifacts": [
+    {
+      "file": "iniCat-1.0.0-x64.exe",
+      "bytes": 190965093,
+      "sha256": "763f3e07a1be0eaae39a1b1ff9ad1479a6b80e0d4d524e3b4709debdf441fda3",
+      "kind": "NSIS installer"
+    },
+    {
+      "file": "iniCat-1.0.0-portable.exe",
+      "bytes": 175997847,
+      "sha256": "43fc7b38dc59e3f7c3328d58c87d76f7b570d556763b7755e53bef1197570b23",
+      "kind": "portable"
+    }
+  ],
+  "note": "The executables are attached to GitHub Releases, not committed to the repository."
+}
