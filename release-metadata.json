@@ -1,24 +1,42 @@
 {
   "product": "iniCat",
-  "version": "1.0.0",
-  "releaseTag": "v1.0.0",
+  "version": "1.0.5",
+  "releaseTag": "v1.0.5",
   "platform": "Windows x64",
-  "buildId": "50723578827462162549ac0bdd081dee661129211449c1dc2b71aeeffe5eadbb",
-  "freezeManifestSha256": "a10cf6c9ab904d5c665b13b34def293b1c6fda64553e14a165c6136d7f4ff650",
-  "sourceTreeSha256": "4c4b8e7ae953473499a4d72a4afad99ac4ba6068a8aa4ca36f4bcb5521b74259",
+  "buildId": "inicat-1.0.5-win-x64-20261221T152623Z-license-v1.0.5",
+  "freezeLabel": "inicat-1.0.5-clean-release-art-live",
+  "freezeManifestSha256": "5356f73a6ee84ef1f259aa00f38f97358350adc8362c9bca088c6c85c26319b8",
+  "freezeManifestHash": "c30197e018c04e3356e3dd063032b98ca10254f42e8e29bef3e0eca73e8fb93d",
+  "sourceTreeSha256": "dbb59cd07f438f20ac2f3861a62992f04798e41e5e9b243061979883e472633b",
   "artifacts": [
     {
-      "file": "iniCat-1.0.0-x64.exe",
-      "bytes": 190965093,
-      "sha256": "763f3e07a1be0eaae39a1b1ff9ad1479a6b80e0d4d524e3b4709debdf441fda3",
-      "kind": "NSIS installer"
+      "file": "iniCat-1.0.5-x64.exe",
+      "bytes": 191126634,
+      "sha256": "95e39090755b318a64d525c3143e4c5feda3a4bd7acab30423043a9e41aa6ec0",
+      "kind": "Windows x64 NSIS installer"
     },
     {
-      "file": "iniCat-1.0.0-portable.exe",
-      "bytes": 175997847,
-      "sha256": "43fc7b38dc59e3f7c3328d58c87d76f7b570d556763b7755e53bef1197570b23",
-      "kind": "portable"
+      "file": "iniCat-1.0.5-portable.exe",
+      "bytes": 176112926,
+      "sha256": "656e9c03e4c61178efdc13bc657ceafff1ce75236e4f5af935ff1fde64ed6389",
+      "kind": "Windows x64 portable"
     }
   ],
-  "note": "The executables are attached to GitHub Releases, not committed to the repository."
+  "qa": {
+    "fullSmoke": "19/19 steps; 137/137 checks PASS",
+    "artLiveScrub": "27/27 PASS",
+    "transitionMenuAndDnD": "30/30 PASS",
+    "cleanRelease": "14/14 PASS",
+    "uiFixes": "28/28 PASS",
+    "uiPolish": "36/36 PASS",
+    "licensePortable": "81/81 PASS",
+    "installUpdatePortableUninstall": "81 PASS / 0 FAIL / 0 SKIP",
+    "freeze": "450 records; VERIFIED"
+  },
+  "releaseNotes": "PATCH_NOTES_v1.0.5.md",
+  "importantLimitations": [
+    "Windows executables are unsigned.",
+    "No macOS DMG or MAS package was built or tested.",
+    "FFmpeg corresponding-source package is incomplete: external dependency source archives remain outstanding."
+  ]
 }
