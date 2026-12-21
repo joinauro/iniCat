@@ -1,52 +1,55 @@
-# FFmpeg Corresponding Source — v1.0.0
+# FFmpeg Corresponding Source — iniCat 1.0.5
 
-This file records the source identity for the FFmpeg executables bundled with iniCat 1.0.0 and the publication step required for GPL compliance.
+## Current compliance status: INCOMPLETE
 
-## Binary identity from the iniCat release manifest
+The FFmpeg and ffprobe binaries bundled with iniCat 1.0.5 are unchanged from the previously documented GPL-enabled build. The release report explicitly identifies an outstanding source-distribution gap: the external dependency source archives referenced by the build recipe (`external/` / `scripts.d`) have not yet been included in the corresponding-source bundle.
 
-- FFmpeg version string: `n9.0.1-11-ge47273f4d9-20260831`
-- FFprobe version string: `n9.0.1-11-ge47273f4d9-20260831`
+**Do not treat the GPL corresponding-source obligation as fully satisfied until the missing external source archives and all other required corresponding materials have been published and verified.**
+
+## Binary identity
+
+- FFmpeg / ffprobe version string: `n9.0.1-11-ge47273f4d9-20260831`
 - FFmpeg source revision: `e47273f4d9`
 - Build date: `2026-08-31`
 - Configure flags include `--enable-gpl` and `--enable-version3`.
-- The release manifest records `gpl: true`.
-- `ffmpeg.exe` SHA-256: `daeea959fd6a400eec29bf1ede560962e92546ec31fe5f60ccdc076a4c3db3fa`
-- `ffprobe.exe` SHA-256: `fe3a94d2b2899191234870d95e85fd2bcc9c0cee830e7d8d78fcea8a2375155f`
+- FFmpeg SHA-256: `daeea959fd6a400eec29bf1ede560962e92546ec31fe5f60ccdc076a4c3db3fa`
+- FFprobe SHA-256: `fe3a94d2b2899191234870d95e85fd2bcc9c0cee830e7d8d78fcea8a2375155f`
 
-## Source references
+## Available source materials
+
+The iniCat 1.0.5 release evidence directory contains a source bundle and related metadata:
+
+- `source/FFMPEG-SOURCE-MANIFEST.json` — SHA-256 recorded as `68130e1f…`
+- `source/README-CORRESPONDING-SOURCE.md` — SHA-256 recorded as `bb2da7a8…`
+- `source/fetch-ffmpeg-corresponding-source.ps1` — SHA-256 recorded as `de577b02…`
+- `source/SHA256SUMS.txt` — five entries, verified; SHA-256 recorded as `740ed092…`
+
+The report states that the FFmpeg source and recipe inputs in this bundle are unchanged and retain their recorded hashes.
+
+## Outstanding item
+
+The external dependency source archives under `external/` (referenced by the build recipe / `scripts.d`) were not uploaded into the bundle. The fetch script is provided to retrieve the missing materials, but its output still needs to be collected, checked against the exact build manifest and published.
+
+Before marking compliance complete:
+
+1. Run the supplied `fetch-ffmpeg-corresponding-source.ps1` in the documented environment.
+2. Collect all external library source archives and any patches needed by the exact build.
+3. Verify every archive and source item against the source manifest and checksums.
+4. Include the exact FFmpeg source revision, build scripts/recipe, configure options and applicable license texts.
+5. Publish the complete source bundle at a stable public URL.
+6. Add that URL to this document, the README and the GitHub Release description.
+
+**Verified complete corresponding-source URL:** NOT YET AVAILABLE.
+
+## References
 
 - FFmpeg source revision: https://github.com/FFmpeg/FFmpeg/tree/e47273f4d9
-- BtbN FFmpeg-Builds release page: https://github.com/BtbN/FFmpeg-Builds/releases
-- BtbN build scripts commit/tag: not explicitly recorded in the supplied release manifest. Recover it from the original build archive/config before claiming exact reproducibility.
-- FFmpeg legal notes: https://ffmpeg.org/legal.html
+- BtbN FFmpeg-Builds: https://github.com/BtbN/FFmpeg-Builds/releases
+- FFmpeg legal information: https://ffmpeg.org/legal.html
 - GPLv3: https://www.gnu.org/licenses/gpl-3.0.html
 
-## Publication requirement — do not skip
+The upstream FFmpeg source commit alone may not be sufficient for this build because external libraries are statically included. The source bundle must match the actual distributed binaries and build recipe.
 
-The FFmpeg build is configured with GPL/version-3 features and a large set of external libraries. Do not assume that linking only the upstream FFmpeg commit is sufficient for a statically built binary.
+## Scope
 
-Before making the iniCat release publicly available, verify and publish the complete corresponding source materials for the exact distributed FFmpeg and ffprobe binaries. The corresponding source package should include, as applicable:
-
-1. Exact FFmpeg source revision `e47273f4d9`.
-2. Exact BtbN build scripts/revision used for the recorded build.
-3. Exact source archives or pinned source revisions for the external libraries statically included in the binary.
-4. Any patches and modifications applied to those sources.
-5. The exact configure line and build configuration.
-6. Scripts and instructions needed to reproduce the build to the extent required by the applicable GPL terms.
-7. The applicable GPL license texts and notices.
-
-The iniCat build manifest records the configure line in `resources/licenses/FFMPEG-BUILD-CONFIG.txt`. That file is included in the installed application, but this repository does not contain the full build-source and dependency-source archives.
-
-### Where to publish the source
-
-To keep the main iniCat Releases page limited to the two iniCat EXE files, the corresponding FFmpeg source can be published in a separate public repository or source archive. Add the final, verified URL here:
-
-**FFmpeg corresponding source URL:** `ADD_VERIFIED_SOURCE_ARCHIVE_URL_BEFORE_PUBLIC_RELEASE`
-
-Also put this URL next to the application download links in `README.md` and in the GitHub Release description.
-
-Do not mark GPL source compliance as complete until the exact source archive has been checked against the distributed FFmpeg/ffprobe build. Do not substitute a current FFmpeg source tree or a different build.
-
-## Important distinction
-
-This source package concerns the separately distributed FFmpeg/ffprobe third-party tools. It does **not** require publishing the proprietary iniCat application source solely because iniCat invokes FFmpeg as a separate helper process. The precise legal treatment of the complete distribution should be confirmed by counsel familiar with GPLv3 and the actual packaging/integration.
+This document concerns the separately distributed FFmpeg and ffprobe helper executables. It does not publish the proprietary iniCat application source. The legal treatment of the complete distribution should be checked against the actual packaging and integration by counsel familiar with GPLv3.
