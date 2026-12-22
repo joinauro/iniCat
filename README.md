@@ -193,7 +193,7 @@ Additional final checks:
 
 The complete Corresponding Source for the GPL-enabled FFmpeg/ffprobe build is published in this repository:
 
-**[FFmpeg GPLv3 Corresponding Source — iniCat 1.0.5](FFmpeg-GPLv3-1.0.5/README.md)**
+**[FFmpeg GPLv3 Corresponding Source — iniCat 1.0.5](https://github.com/joinauro/iniCat/tree/main/FFmpeg-GPLv3-1.0.5)**
 
 - FFmpeg source commit `e47273f4d9227152dcbf543cebaf9e2430ddbcc4`, exact FFmpeg-Builds recipe commit `8267213e26c1031621e6e1210fe3aa4867214f6a`, and **all 72 pinned external source repositories** (68 `scripts.d` entries; 69 Git commits, 1 tag, 2 SVN revisions).
 - Verification: **72/72 archives OK, 15/15 checks PASS**; full archive SHA-256 values are in the bundle.
