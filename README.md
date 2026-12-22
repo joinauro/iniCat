@@ -34,7 +34,7 @@ No subscription&nbsp; · &nbsp;No paywall&nbsp; · &nbsp;No paid activation
   </a>
   &nbsp;
   <a href="https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-portable.exe">
-    <img alt="Download Portable Edition" src="https://img.shields.io/badge/PORTABLE- DOWNLOAD-20232a?style=for-the-badge">
+    <img alt="Download Portable Edition" src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-20232a?style=for-the-badge">
   </a>
 </p>
 
