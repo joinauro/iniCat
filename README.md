@@ -38,7 +38,7 @@ No subscription&nbsp; · &nbsp;No paywall&nbsp; · &nbsp;No paid activation
   </a>
 </p>
 
-[Official website](https://inicat.pro/) &nbsp;·&nbsp; [What's new in 1.0.5](PATCH_NOTES_v1.0.5.md) &nbsp;·&nbsp; [All releases](https://github.com/joinauro/iniCat/releases) &nbsp;·&nbsp; [License](LICENSE)
+[Official website](https://inicat.pro/) &nbsp;·&nbsp; [What's new in 1.0.5](PATCH_NOTES_v1.0.5.md) &nbsp;·&nbsp; [All releases](https://github.com/joinauro/iniCat/releases) &nbsp;·&nbsp; [License](LICENSE) &nbsp;·&nbsp; [FFmpeg GPLv3 Source](FFmpeg-GPLv3-1.0.5/README.md)
 
 </div>
 
@@ -189,11 +189,22 @@ Additional final checks:
 - EULA, licenses and portable checks: 81/81 PASS.
 - Legacy transition engine: 80 transition records and geometry/seam checks passed.
 
+## FFmpeg GPLv3 Corresponding Source
+
+The complete Corresponding Source for the GPL-enabled FFmpeg/ffprobe build is published in this repository:
+
+**[FFmpeg GPLv3 Corresponding Source — iniCat 1.0.5](FFmpeg-GPLv3-1.0.5/README.md)**
+
+- FFmpeg source commit `e47273f4d9227152dcbf543cebaf9e2430ddbcc4`, exact FFmpeg-Builds recipe commit `8267213e26c1031621e6e1210fe3aa4867214f6a`, and **all 72 pinned external source repositories** (68 `scripts.d` entries; 69 Git commits, 1 tag, 2 SVN revisions).
+- Verification: **72/72 archives OK, 15/15 checks PASS**; full archive SHA-256 values are in the bundle.
+- The four largest archives are split into ≤20 MiB parts for GitHub; reassembly/verification instructions are in the bundle README.
+- **Official FFmpeg repository on GitHub:** [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) · [pinned commit](https://github.com/FFmpeg/FFmpeg/tree/e47273f4d9227152dcbf543cebaf9e2430ddbcc4) · [FFmpeg legal](https://ffmpeg.org/legal.html)
+- The application does **not** download source archives automatically, and the installer does not embed them: the About / Licenses links simply open the public GitHub pages in your browser. See [FFmpeg Corresponding Source](FFMPEG-CORRESPONDING-SOURCE.md) and [Third-Party Notices](THIRD-PARTY-NOTICES.md).
+
 ## Known limitations
 
 - **Code signing:** Windows binaries are unsigned; SmartScreen may show an Unknown Publisher warning.
 - **macOS:** no macOS DMG or MAS package was built or tested for 1.0.5. A separate Mac build and acceptance process is required.
-- **FFmpeg source compliance:** the corresponding-source package for the bundled GPL-enabled FFmpeg build is not yet complete; external dependency source archives remain outstanding. See [FFmpeg Corresponding Source](FFMPEG-CORRESPONDING-SOURCE.md).
 - **HEVC:** preview is platform-dependent and uses the FFmpeg fallback in this build. HEVC export is CPU-based through `libx265`.
 - **WebCodecs exact-frame path:** progressive MP4/MOV/M4V up to 384 MB; other formats and cases use the FFmpeg fallback.
 - **Media relinking:** media paths are absolute; there is no relink dialog.
@@ -221,7 +232,7 @@ Get-FileHash .\iniCat-1.0.5-portable.exe -Algorithm SHA256
 
 The proprietary iniCat application components are distributed under the **[iniCat Proprietary Freeware License](LICENSE)**. This permits free personal and commercial use of the unmodified official application. It is a proprietary freeware license, not an open-source license.
 
-Third-party components remain subject to their own licenses. The bundled FFmpeg build is GPL-enabled. The complete corresponding source package, including external dependency sources, must be published before the GPL source obligation can be considered complete. See [Third-Party Notices](THIRD-PARTY-NOTICES.md) and [FFmpeg Corresponding Source](FFMPEG-CORRESPONDING-SOURCE.md).
+Third-party components remain subject to their own licenses. The bundled FFmpeg build is GPL-enabled. Its complete corresponding source, including all statically linked external dependency sources, is published in [FFmpeg GPLv3 Corresponding Source](FFmpeg-GPLv3-1.0.5/README.md) and documented in [FFmpeg Corresponding Source](FFMPEG-CORRESPONDING-SOURCE.md) and [Third-Party Notices](THIRD-PARTY-NOTICES.md). The official upstream FFmpeg repository is [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg).
 
 ## Support
 

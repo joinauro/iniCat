@@ -29,3 +29,8 @@ diagnostics-attempts/
 *.log
 .DS_Store
 Thumbs.db
+
+# FFmpeg GPLv3 corresponding-source bundle: required public GPL sources.
+# Keep every archive and split part tracked even though general build output
+# patterns above ignore *.tar.gz, *.zip and similar files.
+!FFmpeg-GPLv3-1.0.5/**

@@ -111,7 +111,7 @@ Get-FileHash .\iniCat-1.0.5-portable.exe -Algorithm SHA256
 
 - The Windows executables are unsigned. Windows SmartScreen may show an Unknown Publisher warning.
 - No macOS DMG or MAS package was built or tested for 1.0.5. A separate Mac build, signing/notarisation and acceptance testing are required.
-- The FFmpeg corresponding-source package is not yet complete: the external dependency source archives (`external/`, referenced by the build recipe) have not been included. Do not treat the GPL corresponding-source obligation as fully satisfied until these materials are published. See [FFmpeg Corresponding Source](FFMPEG-CORRESPONDING-SOURCE.md).
+- The complete FFmpeg corresponding-source package, including the 72 pinned external dependency source archives, is published in this repository: [FFmpeg GPLv3 Corresponding Source](FFmpeg-GPLv3-1.0.5/README.md). See [FFmpeg Corresponding Source](FFMPEG-CORRESPONDING-SOURCE.md). The application does not download these archives automatically; the About / Licenses links open the GitHub page in the browser.
 - HEVC preview is platform-dependent; the current build uses the FFmpeg fallback. HEVC export is CPU-based through `libx265`.
 - The exact WebCodecs frame path supports progressive MP4/MOV/M4V up to 384 MB; other formats and cases use the FFmpeg fallback.
 - There is no automatic updater.

@@ -37,11 +37,23 @@ The checksums are already recorded in `SHA256SUMS.txt`.
 
 You do not need to commit either executable to the Git repository. Keep the two EXE files as Release assets only.
 
-## 4. Important third-party source step
+## 4. FFmpeg GPLv3 corresponding source (published in this repository)
 
-The bundled FFmpeg build is GPL-enabled. Before making the release public, verify and publish the corresponding source materials for the exact FFmpeg/ffprobe build, including relevant external dependencies and build scripts. A link to the FFmpeg source commit alone may not cover the static dependency sources.
+The bundled FFmpeg build is GPL-enabled. The complete corresponding source is published in the
+`FFmpeg-GPLv3-1.0.5/` folder of this repository:
 
-To keep the main iniCat Release limited to the two iniCat EXE files, host the FFmpeg corresponding source separately (for example, in a separate public source repository) and link to it from `FFMPEG-CORRESPONDING-SOURCE.md`, `THIRD-PARTY-NOTICES.md` and the Release description.
+**https://github.com/joinauro/iniCat/tree/main/FFmpeg-GPLv3-1.0.5**
+
+It contains the exact FFmpeg source, exact FFmpeg-Builds recipe and all 72 external dependency
+source archives (as full `.tar.gz` files or ≤20 MiB `.part-NN` pieces). Keep `FFmpeg-GPLv3-1.0.5/`
+and its `external/` folder intact when uploading; do not omit the part files. Link to it from
+`README.md`, `FFMPEG-CORRESPONDING-SOURCE.md`, `THIRD-PARTY-NOTICES.md`, the Release description
+and the application About / Licenses dialog. The app must link to this public page and must not
+download source archives automatically.
+
+Before publishing, verify a fresh copy with `node verify-external-sources.cjs .` inside
+`FFmpeg-GPLv3-1.0.5/` (expected 15/15 PASS, 72 archives, 609,592,657 bytes). Official upstream
+FFmpeg repository: https://github.com/FFmpeg/FFmpeg.
 
 ## 5. Do not upload
 
@@ -53,4 +65,6 @@ Do not add these to this public repository:
 - local build folders;
 - `.env` files.
 
-The `.gitignore` included here blocks common source/build folders and executable/archive files, but review staged files before the first push.
+The `.gitignore` included here blocks common source/build folders and executable/archive files,
+with an explicit exception for the public `FFmpeg-GPLv3-1.0.5/` GPL source bundle. Review staged
+files before the first push.

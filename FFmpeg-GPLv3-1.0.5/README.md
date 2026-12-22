@@ -9,6 +9,12 @@ FFmpeg.
 > This repository/folder contains **third-party FFmpeg Corresponding Source only**.
 > It does not contain iniCat application code or the Windows binaries.
 
+**Public location (GitHub):** https://github.com/joinauro/iniCat/tree/main/FFmpeg-GPLv3-1.0.5  
+**Official FFmpeg repository on GitHub:** https://github.com/FFmpeg/FFmpeg ·
+[pinned commit](https://github.com/FFmpeg/FFmpeg/tree/e47273f4d9227152dcbf543cebaf9e2430ddbcc4) ·
+[FFmpeg downloads](https://ffmpeg.org/download.html) ·
+[BtbN FFmpeg-Builds recipe](https://github.com/BtbN/FFmpeg-Builds)
+
 ## Release identity
 
 | Item | Value |

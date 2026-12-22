@@ -2,3 +2,7 @@
 *.md text eol=lf
 *.txt text eol=lf
 *.json text eol=lf
+*.sha256 text eol=lf
+
+# Keep the GPL source bundle byte-for-byte identical to the verified tar/checksum manifest (no EOL conversion).
+FFmpeg-GPLv3-1.0.5/** -text

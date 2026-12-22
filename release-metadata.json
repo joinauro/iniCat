@@ -36,7 +36,14 @@
   "releaseNotes": "PATCH_NOTES_v1.0.5.md",
   "importantLimitations": [
     "Windows executables are unsigned.",
-    "No macOS DMG or MAS package was built or tested.",
-    "FFmpeg corresponding-source package is incomplete: external dependency source archives remain outstanding."
-  ]
+    "No macOS DMG or MAS package was built or tested."
+  ],
+  "ffmpegCorrespondingSource": {
+    "url": "https://github.com/joinauro/iniCat/tree/main/FFmpeg-GPLv3-1.0.5",
+    "officialFfmpegRepository": "https://github.com/FFmpeg/FFmpeg",
+    "status": "published",
+    "externalArchives": 72,
+    "archiveBytes": 609592657,
+    "verification": "15/15 PASS"
+  }
 }
