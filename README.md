@@ -17,7 +17,7 @@ No subscription&nbsp; · &nbsp;No paywall&nbsp; · &nbsp;No paid activation
     <img alt="Windows x64" src="https://img.shields.io/badge/WINDOWS-x64-2675d8?style=for-the-badge&logo=windows&logoColor=white">
   </a>
   <a href="https://github.com/joinauro/iniCat/releases">
-    <img alt="Version 1.0.5" src="https://img.shields.io/badge/VERSION-1.0.5-6c63ff?style=for-the-badge">
+    <img alt="Version 1.0.6" src="https://img.shields.io/badge/VERSION-1.0.6-6c63ff?style=for-the-badge">
   </a>
   <a href="LICENSE">
     <img alt="Proprietary Freeware" src="https://img.shields.io/badge/LICENSE-PROPRIETARY%20FREEWARE-2ea44f?style=for-the-badge">
@@ -29,16 +29,16 @@ No subscription&nbsp; · &nbsp;No paywall&nbsp; · &nbsp;No paid activation
     <img alt="Visit official website" src="https://img.shields.io/badge/EXPLORE-inicat.pro-6c63ff?style=for-the-badge">
   </a>
   &nbsp;
-  <a href="https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-x64.exe">
+  <a href="https://github.com/joinauro/iniCat/releases/download/v1.0.6/iniCat-1.0.6-x64.exe">
     <img alt="Download Windows Installer" src="https://img.shields.io/badge/GET%20THE%20APP-WINDOWS%20INSTALLER-1769aa?style=for-the-badge">
   </a>
   &nbsp;
-  <a href="https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-portable.exe">
+  <a href="https://github.com/joinauro/iniCat/releases/download/v1.0.6/iniCat-1.0.6-portable.exe">
     <img alt="Download Portable Edition" src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-20232a?style=for-the-badge">
   </a>
 </p>
 
-[Official website](https://inicat.pro/) &nbsp;·&nbsp; [What's new in 1.0.5](PATCH_NOTES_v1.0.5.md) &nbsp;·&nbsp; [All releases](https://github.com/joinauro/iniCat/releases) &nbsp;·&nbsp; [License](LICENSE) &nbsp;·&nbsp; [FFmpeg GPLv3 Source](FFmpeg-GPLv3-1.0.5/README.md)
+[Official website](https://inicat.pro/) &nbsp;·&nbsp; [Release notes 1.0.6](https://github.com/joinauro/iniCat/releases/tag/v1.0.6) &nbsp;·&nbsp; [Previous version: 1.0.5](PATCH_NOTES_v1.0.5.md) &nbsp;·&nbsp; [All releases](https://github.com/joinauro/iniCat/releases) &nbsp;·&nbsp; [License](LICENSE) &nbsp;·&nbsp; [FFmpeg GPLv3 Source](FFmpeg-GPLv3-1.0.5/README.md)
 
 </div>
 
@@ -48,7 +48,7 @@ No subscription&nbsp; · &nbsp;No paywall&nbsp; · &nbsp;No paid activation
 
 iniCat is a Windows desktop video editor built around a multi-layer editing workflow, visual transitions, audio tools and adaptive preview quality.
 
-The official Windows x64 application is free for personal and commercial use. Use it for your own videos, client projects, monetised content and creative work. There are no subscriptions or paid feature unlocks in the 1.0.5 release.
+The official Windows x64 application is free for personal and commercial use. Use it for your own videos, client projects, monetised content and creative work. There are no subscriptions or paid feature unlocks in the 1.0.6 release.
 
 > This is the public download and documentation repository. The proprietary iniCat application source code is not published here.
 
@@ -127,7 +127,7 @@ Work with 4K projects and 60 FPS workflows, subject to media format, codec and h
 </tr>
 </table>
 
-## Download iniCat 1.0.5
+## Download iniCat 1.0.6
 
 <div align="center">
 
@@ -135,7 +135,7 @@ Work with 4K projects and 60 FPS workflows, subject to media format, codec and h
 |:---:|:---:|
 | Recommended for most users | Run without conventional installation |
 | [**Download Installer**](https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-x64.exe) | [**Download Portable**](https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-portable.exe) |
-| `iniCat-1.0.5-x64.exe` | `iniCat-1.0.5-portable.exe` |
+| `iniCat-1.0.6-x64.exe` | `iniCat-1.0.6-portable.exe` |
 
 **Both editions are free.**
 
@@ -151,9 +151,9 @@ The installer uses a per-user location by default:
 
 ### Windows security notice
 
-The v1.0.5 executables are not signed with a trusted code-signing certificate. Windows may show an **Unknown publisher** or SmartScreen warning. Download only from this official repository and verify the SHA-256 checksums below.
+The v1.0.5 executables were not signed with a trusted code-signing certificate. The v1.0.6 release notes do not specify the signing status of the new binaries. If Windows displays a SmartScreen warning, verify the download using the SHA-256 manifest attached to the release.
 
-## What's new in 1.0.5
+## Previous release highlights: 1.0.5
 
 The 1.0.5 release focuses on making editing interactions feel correct and predictable:
 
@@ -166,9 +166,9 @@ The 1.0.5 release focuses on making editing interactions feel correct and predic
 
 Read the full **[iniCat 1.0.5 Patch Notes](PATCH_NOTES_v1.0.5.md)** for implementation details, test evidence and known limitations.
 
-## Production verification
+## Production verification for 1.0.5
 
-The final Windows x64 build was frozen and verified.
+The v1.0.5 Windows x64 build was frozen and verified.
 
 <div align="center">
 
@@ -201,7 +201,7 @@ The complete Corresponding Source for the GPL-enabled FFmpeg/ffprobe build is pu
 - **Official FFmpeg repository on GitHub:** [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) · [pinned commit](https://github.com/FFmpeg/FFmpeg/tree/e47273f4d9227152dcbf543cebaf9e2430ddbcc4) · [FFmpeg legal](https://ffmpeg.org/legal.html)
 - The application does **not** download source archives automatically, and the installer does not embed them: the About / Licenses links simply open the public GitHub pages in your browser. See [FFmpeg Corresponding Source](FFMPEG-CORRESPONDING-SOURCE.md) and [Third-Party Notices](THIRD-PARTY-NOTICES.md).
 
-## Known limitations
+## Known limitations documented for 1.0.5
 
 - **Code signing:** Windows binaries are unsigned; SmartScreen may show an Unknown Publisher warning.
 - **macOS:** no macOS DMG or MAS package was built or tested for 1.0.5. A separate Mac build and acceptance process is required.
@@ -214,19 +214,14 @@ The complete Corresponding Source for the GPL-enabled FFmpeg/ffprobe build is pu
 
 ## Verify your download
 
-Compare the downloaded file's SHA-256 hash with the values below.
-
-| Release asset | Size | SHA-256 |
-|---|---:|---|
-| `iniCat-1.0.5-x64.exe` | 191,126,634 bytes | `95e39090755b318a64d525c3143e4c5feda3a4bd7acab30423043a9e41aa6ec0` |
-| `iniCat-1.0.5-portable.exe` | 176,112,926 bytes | `656e9c03e4c61178efdc13bc657ceafff1ce75236e4f5af935ff1fde64ed6389` |
-
-PowerShell:
+Download the official [SHA256SUMS.txt manifest for v1.0.6](https://github.com/joinauro/iniCat/releases/download/v1.0.6/SHA256SUMS.txt) from the release. Calculate the hashes of your downloaded files in PowerShell:
 
 ```powershell
-Get-FileHash .\iniCat-1.0.5-x64.exe -Algorithm SHA256
-Get-FileHash .\iniCat-1.0.5-portable.exe -Algorithm SHA256
+Get-FileHash .\iniCat-1.0.6-x64.exe -Algorithm SHA256
+Get-FileHash .\iniCat-1.0.6-portable.exe -Algorithm SHA256
 ```
+
+Compare the resulting hashes with the matching entries in `SHA256SUMS.txt`. Do not use the historical v1.0.5 hashes to verify v1.0.6 files.
 
 ## License and third-party software
 
@@ -239,7 +234,7 @@ Third-party components remain subject to their own licenses. The bundled FFmpeg 
 - Website: <a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">https://inicat.pro/</a>
 - Email: [JoinAuro@gmail.com](mailto:JoinAuro@gmail.com)
 - [Report an issue](https://github.com/joinauro/iniCat/issues)
-- [Read 1.0.5 Patch Notes](PATCH_NOTES_v1.0.5.md)
+- [Read 1.0.5 historical Patch Notes](PATCH_NOTES_v1.0.5.md)
 
 ---
 
@@ -249,6 +244,6 @@ Third-party components remain subject to their own licenses. The bundled FFmpeg 
 
 © 2026 Lyashko A.V. / Ляшко Андрей Викторович. All rights reserved.
 
-<a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">Official Website</a> · [Download iniCat](https://github.com/joinauro/iniCat/releases) · [Patch Notes](PATCH_NOTES_v1.0.5.md) · [License](LICENSE)
+<a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">Official Website</a> · [Download iniCat 1.0.6](https://github.com/joinauro/iniCat/releases/tag/v1.0.6) · [Previous Patch Notes](PATCH_NOTES_v1.0.5.md) · [License](LICENSE)
 
 </div>
