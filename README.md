@@ -11,7 +11,7 @@ No subscription. No paywall. No paid activation.
 [![Version](https://img.shields.io/badge/version-1.0.5-6c63ff?style=for-the-badge)](https://github.com/joinauro/iniCat/releases)
 [![License](https://img.shields.io/badge/license-Proprietary_Freeware-2ea44f?style=for-the-badge)](LICENSE)
 
-<a href="https://inicat.pro/">
+<a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">
   <img alt="Official Website" src="https://img.shields.io/badge/Official%20Website-inicat.pro-6c63ff?style=for-the-badge">
 </a>
 &nbsp;
@@ -23,7 +23,7 @@ No subscription. No paywall. No paid activation.
   <img alt="Download Portable Edition" src="https://img.shields.io/badge/Download-Portable-20232a?style=for-the-badge">
 </a>
 
-[Official website](https://inicat.pro/) · [What's new in 1.0.5](PATCH_NOTES_v1.0.5.md) · [All releases](https://github.com/joinauro/iniCat/releases) · [License](LICENSE)
+<a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">Official website</a> · [What's new in 1.0.5](PATCH_NOTES_v1.0.5.md) · [All releases](https://github.com/joinauro/iniCat/releases) · [License](LICENSE)
 
 </div>
 
@@ -37,7 +37,7 @@ The official Windows x64 application is free for personal and commercial use. Us
 
 > This is the public download and documentation repository. The proprietary iniCat application source code is not published here.
 
-**Official website:** [https://inicat.pro/](https://inicat.pro/)
+**Official website:** <a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">https://inicat.pro/</a>
 
 ## What you can do
 
@@ -98,7 +98,7 @@ Work with 4K projects and 60 FPS workflows, subject to media format, codec and h
 
 **Both editions are free.**
 
-[Visit the official website](https://inicat.pro/)
+<a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">Visit the official website</a>
 
 </div>
 
@@ -184,7 +184,7 @@ Third-party components remain subject to their own licenses. The bundled FFmpeg 
 
 ## Support
 
-- Website: [https://inicat.pro/](https://inicat.pro/)
+- Website: <a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">https://inicat.pro/</a>
 - Email: [JoinAuro@gmail.com](mailto:JoinAuro@gmail.com)
 - [Report an issue](https://github.com/joinauro/iniCat/issues)
 - [Read 1.0.5 Patch Notes](PATCH_NOTES_v1.0.5.md)
@@ -197,6 +197,6 @@ Third-party components remain subject to their own licenses. The bundled FFmpeg 
 
 © 2026 Lyashko A.V. / Ляшко Андрей Викторович. All rights reserved.
 
-[Official Website](https://inicat.pro/) · [Download iniCat](https://github.com/joinauro/iniCat/releases) · [Patch Notes](PATCH_NOTES_v1.0.5.md) · [License](LICENSE)
+<a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">Official Website</a> · [Download iniCat](https://github.com/joinauro/iniCat/releases) · [Patch Notes](PATCH_NOTES_v1.0.5.md) · [License](LICENSE)
 
 </div>
