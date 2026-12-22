@@ -134,7 +134,7 @@ Work with 4K projects and 60 FPS workflows, subject to media format, codec and h
 | Windows Installer | Portable Edition |
 |:---:|:---:|
 | Recommended for most users | Run without conventional installation |
-| [**Download Installer**](https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-x64.exe) | [**Download Portable**](https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-portable.exe) |
+| [**Download Installer**](https://github.com/joinauro/iniCat/releases/download/v1.0.6/iniCat-1.0.6-x64.exe) | [**Download Portable**](https://github.com/joinauro/iniCat/releases/download/v1.0.6/iniCat-1.0.6-portable.exe) |
 | `iniCat-1.0.6-x64.exe` | `iniCat-1.0.6-portable.exe` |
 
 **Both editions are free.**
