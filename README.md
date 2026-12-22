@@ -11,7 +11,7 @@ No subscription. No paywall. No paid activation.
 [![Version](https://img.shields.io/badge/version-1.0.5-6c63ff?style=for-the-badge)](https://github.com/joinauro/iniCat/releases)
 [![License](https://img.shields.io/badge/license-Proprietary_Freeware-2ea44f?style=for-the-badge)](LICENSE)
 
-<a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">
+<a href="https://inicat.pro/">
   <img alt="Official Website" src="https://img.shields.io/badge/Official%20Website-inicat.pro-6c63ff?style=for-the-badge">
 </a>
 &nbsp;
