@@ -1,29 +1,44 @@
 <div align="center">
 
+<a href="https://inicat.pro/">
+  <img src="https://inicat.pro/assets/logo.svg" alt="iniCat logo" width="132">
+</a>
+
 # iniCat
 
 ### Make videos. Keep your creative freedom.
 
-**A free Windows video editor for personal and commercial projects.**  
-No subscription. No paywall. No paid activation.
+**A free Windows video editor for personal and commercial projects.**
 
-[![Windows x64](https://img.shields.io/badge/Windows-x64-2675d8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/joinauro/iniCat/releases)
-[![Version](https://img.shields.io/badge/version-1.0.5-6c63ff?style=for-the-badge)](https://github.com/joinauro/iniCat/releases)
-[![License](https://img.shields.io/badge/license-Proprietary_Freeware-2ea44f?style=for-the-badge)](LICENSE)
+No subscription&nbsp; · &nbsp;No paywall&nbsp; · &nbsp;No paid activation
 
-<a href="https://inicat.pro/">
-  <img alt="Official Website" src="https://img.shields.io/badge/Official%20Website-inicat.pro-6c63ff?style=for-the-badge">
-</a>
-&nbsp;
-<a href="https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-x64.exe">
-  <img alt="Download Windows Installer" src="https://img.shields.io/badge/Download-Windows%20Installer-1769aa?style=for-the-badge">
-</a>
-&nbsp;
-<a href="https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-portable.exe">
-  <img alt="Download Portable Edition" src="https://img.shields.io/badge/Download-Portable-20232a?style=for-the-badge">
-</a>
+<p>
+  <a href="https://github.com/joinauro/iniCat/releases">
+    <img alt="Windows x64" src="https://img.shields.io/badge/WINDOWS-x64-2675d8?style=for-the-badge&logo=windows&logoColor=white">
+  </a>
+  <a href="https://github.com/joinauro/iniCat/releases">
+    <img alt="Version 1.0.5" src="https://img.shields.io/badge/VERSION-1.0.5-6c63ff?style=for-the-badge">
+  </a>
+  <a href="LICENSE">
+    <img alt="Proprietary Freeware" src="https://img.shields.io/badge/LICENSE-PROPRIETARY%20FREEWARE-2ea44f?style=for-the-badge">
+  </a>
+</p>
 
-<a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">Official website</a> · [What's new in 1.0.5](PATCH_NOTES_v1.0.5.md) · [All releases](https://github.com/joinauro/iniCat/releases) · [License](LICENSE)
+<p>
+  <a href="https://inicat.pro/">
+    <img alt="Visit official website" src="https://img.shields.io/badge/EXPLORE-inicat.pro-6c63ff?style=for-the-badge">
+  </a>
+  &nbsp;
+  <a href="https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-x64.exe">
+    <img alt="Download Windows Installer" src="https://img.shields.io/badge/GET%20THE%20APP-WINDOWS%20INSTALLER-1769aa?style=for-the-badge">
+  </a>
+  &nbsp;
+  <a href="https://github.com/joinauro/iniCat/releases/latest/download/iniCat-1.0.5-portable.exe">
+    <img alt="Download Portable Edition" src="https://img.shields.io/badge/PORTABLE- DOWNLOAD-20232a?style=for-the-badge">
+  </a>
+</p>
+
+[Official website](https://inicat.pro/) &nbsp;·&nbsp; [What's new in 1.0.5](PATCH_NOTES_v1.0.5.md) &nbsp;·&nbsp; [All releases](https://github.com/joinauro/iniCat/releases) &nbsp;·&nbsp; [License](LICENSE)
 
 </div>
 
