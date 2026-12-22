@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://inicat.pro/">
-  <img src="https://inicat.pro/assets/logo.svg" alt="iniCat logo" width="132">
+  <img src="assets/logo.svg" alt="iniCat logo" width="132">
 </a>
 
 # iniCat
@@ -53,6 +53,32 @@ The official Windows x64 application is free for personal and commercial use. Us
 > This is the public download and documentation repository. The proprietary iniCat application source code is not published here.
 
 **Official website:** <a href="https://inicat.pro/" target="_blank" rel="noopener noreferrer">https://inicat.pro/</a>
+
+
+## Screenshots
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Editor workspace**
+
+<img src="assets/screenshots/editor-workspace.webp" alt="iniCat video editor workspace with multi-track timeline" width="100%">
+
+</td>
+<td width="50%" valign="top">
+
+**Export settings**
+
+<img src="assets/screenshots/export-settings.webp" alt="iniCat export dialog with format, codec, resolution and quality settings" width="100%">
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ## What you can do
 
