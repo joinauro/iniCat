@@ -1,0 +1,4 @@
+reassembled/
+.verify-reassembled/
+.repack-tmp/
+*.new

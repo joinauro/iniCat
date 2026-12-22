@@ -1,0 +1,227 @@
+{
+  "summary": {
+    "bundle": "D:\\iniCup\\FFmpeg-GPLv3-1.0.5",
+    "verifiedAt": "2026-12-21T18:01:31.571Z",
+    "checks": 15,
+    "passed": 15,
+    "failed": 0,
+    "pins": 72,
+    "ok": 72,
+    "totalBytes": 609592657,
+    "archiveLargest": [
+      {
+        "archive": "openssl-0.tar.gz",
+        "bytes": 178188332
+      },
+      {
+        "archive": "openapv-0.tar.gz",
+        "bytes": 137094391
+      },
+      {
+        "archive": "openh264-0.tar.gz",
+        "bytes": 60381205
+      },
+      {
+        "archive": "openmpt-0.tar.gz",
+        "bytes": 31097180
+      },
+      {
+        "archive": "vmaf-0.tar.gz",
+        "bytes": 18611874
+      },
+      {
+        "archive": "mingw-0.tar.gz",
+        "bytes": 15801650
+      },
+      {
+        "archive": "onevpl-0.tar.gz",
+        "bytes": 13123963
+      },
+      {
+        "archive": "svtav1-0.tar.gz",
+        "bytes": 11056840
+      },
+      {
+        "archive": "avisynth-0.tar.gz",
+        "bytes": 10960378
+      },
+      {
+        "archive": "whisper-0.tar.gz",
+        "bytes": 9619441
+      }
+    ],
+    "lfsPointers": 0,
+    "lfsAttrFiles": 0,
+    "submodules": [
+      {
+        "name": "openssl",
+        "repository": "https://github.com/openssl/openssl.git",
+        "pin": "openssl-3.6.3",
+        "status": [
+          " 7ab6a55cfe471267d61e4d28ba43d41defcd87e0 cloudflare-quiche (0.18.0-4-g7ab6a55c)",
+          " f1c75347daa2ea81a941e953f2263e0a4d970c8d cloudflare-quiche/quiche/deps/boringssl (fips-20210429-2974-gf1c75347d)",
+          " ce771805c094d098c25a218bc8e9f7344eccbc5a fuzz/corpora (ce771805)",
+          " 74b1f4fddbc2d6de969815b1992ddc1ae7c643fe gost-engine (v3.0.3-4-g74b1f4f)",
+          " 0b445c73ae1e87577430c6884cdeeca1afa36dbd gost-engine/libprov (0b445c7)",
+          " 784c38f50e70a739400cdd3f2620bac2e2788e6c krb5 (krb5-1.22-beta1~83)",
+          " 7bc597c04b534ddea9b6654481deb31ded8e1bbc oqs-provider (0.8.0-11-g7bc597c)",
+          " 663dea335c80bec7fd96d544ff875af08d6461a9 pkcs11-provider (v1.1.0-17-g663dea3)",
+          " ea9666903c109a8e88a37eb1c60d4e98f01f0299 pkcs11-provider/python-ecdsa (python-ecdsa-0.5-713-gea96669)",
+          " 32fcb0d8e78fd9ffc4568d11ba5916936a46af8c pkcs11-provider/tlsfuzzer (32fcb0d)",
+          " 4e16574d7c52f17c81c3f5e0aa547776a67fdf8e pkcs11-provider/tlslite-ng (v0.3.9x-1638-g4e16574)",
+          " 0e855f952693c8b730abb2fc5a84dfc69562f210 pyca-cryptography (44.0.0-480-g0e855f952)",
+          " 4096fa01715929e08b97e73f3173aee9d57f2a3f python-ecdsa (python-ecdsa-0.5-711-g4096fa0)",
+          " 61f45d9701294fd87ef92d2a7e3dfb076653a562 tlsfuzzer (61f45d9)",
+          " 77ef321dde1a9e6bcf94d73c80f8789a770d8031 tlslite-ng (v0.3.9x-1611-g77ef321)",
+          " aca47066256c167f0ce04d611d718cc85654341e wycheproof (wycheproof-v0-vectors~90)"
+        ]
+      },
+      {
+        "name": "avisynth",
+        "repository": "https://github.com/AviSynth/AviSynthPlus.git",
+        "pin": "de1d1fc0d69e6d308235491b24b8e9b26ac023ff",
+        "status": [
+          " 3f1c185ab414e764c694b8171d1c4d8c5c437517 filesystem (v1.1.2-171-g3f1c185)"
+        ]
+      },
+      {
+        "name": "kvazaar",
+        "repository": "https://github.com/ultravideo/kvazaar.git",
+        "pin": "d6815293f34a094e26ba6c50b8644660ddc13e09",
+        "status": [
+          " 60e25ce7658ced49f03b52ac14c553cf6ea33de4 greatest (v0.9.2-78-g60e25ce)"
+        ]
+      },
+      {
+        "name": "libbluray",
+        "repository": "https://code.videolan.org/videolan/libbluray.git",
+        "pin": "065247e5ef40ccf39857db81e2c1368354a23ef8",
+        "status": [
+          " 139a2194525f2745b98a98e4d8fa627d07440176 contrib/libudfread (1.2.0-3-g139a219)"
+        ]
+      },
+      {
+        "name": "libplacebo",
+        "repository": "https://code.videolan.org/videolan/libplacebo.git",
+        "pin": "22ee762e8e0890fc54068beb670310f0edce7263",
+        "status": [
+          " 74d8a6cb930c68ef617b202c3ff3c59d919e086b 3rdparty/Vulkan-Headers (v1.4.345)",
+          " 97b54ca9e75f5303507699d27c6b4f4efe4641a1 3rdparty/fast_float (v6.1.0-275-g97b54ca)",
+          " 73db193f853e2ee079bf3ca8a64aa2eaf6459043 3rdparty/glad (v0.1.11a-302-g73db193)",
+          " 15206881c006c79667fe5154fe80c01c65410679 3rdparty/jinja (3.1.6)",
+          " 297fc8e356e6836a62087949245d09a28e9f1b13 3rdparty/markupsafe (3.0.3)",
+          " 242f35efa067a46c595645eeda7b1771ea1f83b1 demos/3rdparty/nuklear (4.12.8)"
+        ]
+      },
+      {
+        "name": "snappy",
+        "repository": "https://github.com/google/snappy.git",
+        "pin": "747488a9f3d0daf9b639b6704d7188fba48af179",
+        "status": [
+          " b20cea674170b2ba45da0dfaf03953cdea473d0d third_party/benchmark (v1.9.4-9-gb20cea6)",
+          " b796f7d44681514f58a683a3a71ff17c94edb0c1 third_party/googletest (release-1.8.0-3137-gb796f7d4)"
+        ]
+      },
+      {
+        "name": "srt",
+        "repository": "https://github.com/Haivision/srt.git",
+        "pin": "fcae57145c000a9e7b72aa777adb8f85c2463242",
+        "status": [
+          " 7c175c45a8ba9ac41b8e47d8ebbab557b623b18e submodules/abi-compliance-checker (2.3-24-g7c175c4)"
+        ]
+      },
+      {
+        "name": "zimg",
+        "repository": "https://github.com/sekrit-twc/zimg.git",
+        "pin": "f6cc75ad23db1bb9c53673c15523e6b6e960ffc6",
+        "status": [
+          " cb5b2ce13384ec2491f0c37256ea210034799f69 graphengine (cb5b2ce)",
+          " e2239ee6043f73722e7aa812a459f54a28552929 graphengine/test/googletest (release-1.8.0-2745-ge2239ee6)",
+          " 6910c9d9165801d8827d628cb72eb7ea9dd538c5 test/extra/googletest (release-1.8.0-3518-g6910c9d9)"
+        ]
+      }
+    ],
+    "tarChecked": 72,
+    "vcsEntries": 0,
+    "failedChecks": []
+  },
+  "checks": [
+    {
+      "id": "manifest pin count = 72 repositories (68 scripts.d entries)",
+      "ok": true,
+      "detail": "expected=72, entries=68"
+    },
+    {
+      "id": "fetch results cover every expected pin exactly once",
+      "ok": true,
+      "detail": "results=72, manifestPins=72"
+    },
+    {
+      "id": "fetch reported 72 OK / 0 FAIL (no missing pins)",
+      "ok": true,
+      "detail": "{\"ok\":72,\"failed\":0,\"total\":72}"
+    },
+    {
+      "id": "split archives: all parts verified and reassembled to full SHA-256",
+      "ok": true,
+      "detail": "split=4, reassembled=4, bad=0"
+    },
+    {
+      "id": "all 72 archives exist, sizes and SHA-256 match fetch results",
+      "ok": true,
+      "detail": "bad=0, totalBytes=609592657"
+    },
+    {
+      "id": "fetch report totalBytes equals sum of archive sizes",
+      "ok": true,
+      "detail": "609592657 vs 609592657"
+    },
+    {
+      "id": "all archives pass gzip/tar integrity listing",
+      "ok": true,
+      "detail": "tarChecked=72, errors=0 "
+    },
+    {
+      "id": "archives are source-only (no .git/.svn entries)",
+      "ok": true,
+      "detail": "archivesWithVcsEntries=0"
+    },
+    {
+      "id": "every archive has its slug as root directory",
+      "ok": true,
+      "detail": "badRoot=0"
+    },
+    {
+      "id": "external/SHA256SUMS.txt lists and verifies all 72 archives",
+      "ok": true,
+      "detail": "entries=72, bad=0"
+    },
+    {
+      "id": "FFmpeg source tarball matches manifest SHA-256",
+      "ok": true,
+      "detail": "FFmpeg-e47273f4d9227152dcbf543cebaf9e2430ddbcc4.tar.gz"
+    },
+    {
+      "id": "FFmpeg-Builds recipe tarball matches manifest SHA-256",
+      "ok": true,
+      "detail": "FFmpeg-Builds-8267213e26c1031621e6e1210fe3aa4867214f6a.tar.gz"
+    },
+    {
+      "id": "GPLv3 license text included",
+      "ok": true,
+      "detail": "COPYING.GPLv3"
+    },
+    {
+      "id": "no unresolved Git-LFS pointer files in source checkouts",
+      "ok": true,
+      "detail": "pointers=0"
+    },
+    {
+      "id": "no Git-LFS filter attributes in fetched repositories (LFS not required)",
+      "ok": true,
+      "detail": "attrFiles=0"
+    }
+  ],
+  "lfsPointers": [],
+  "lfsAttrFiles": []
+}
