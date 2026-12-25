@@ -52,7 +52,7 @@ The official application is free for personal and commercial use, including clie
 
 ## Current release: 1.0.13
 
-<badge>Production Stable · Windows x64 · Unsigned</badge>
+**Production Stable · Windows x64 · Unsigned**
 
 Version **1.0.13** passed the final release gate reported for this build. The release acceptance record reports 15/16 checks passed, with no mandatory product, harness or not-run failures. The remaining external blocker is the absence of a trusted Authenticode signing certificate.
 
