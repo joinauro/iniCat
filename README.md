@@ -17,7 +17,7 @@ No subscription · No paywall · No paid activation
     <img alt="Windows x64" src="https://img.shields.io/badge/WINDOWS-x64-2675d8?style=for-the-badge&logo=windows&logoColor=white">
   </a>
   <a href="https://github.com/joinauro/iniCat/releases">
-    <img alt="Version 1.0.13" src="https://img.shields.io/badge/VERSION-1.0.13-6c63ff?style=for-the-badge">
+    <img alt="Version 1.0.15" src="https://img.shields.io/badge/VERSION-1.0.15-6c63ff?style=for-the-badge">
   </a>
   <a href="LICENSE">
     <img alt="Proprietary Freeware" src="https://img.shields.io/badge/LICENSE-PROPRIETARY%20FREEWARE-2ea44f?style=for-the-badge">
@@ -50,11 +50,13 @@ The official application is free for personal and commercial use, including clie
 
 **Website:** [https://inicat.pro/](https://inicat.pro/)
 
-## Current release: 1.0.13
+## Current release: 1.0.15
 
-**Production Stable · Windows x64 · Unsigned**
+**Latest patch · Windows x64 · Unsigned · Targeted patch QA PASS**
 
-Version **1.0.13** passed the final release gate reported for this build. The release acceptance record reports 15/16 checks passed, with no mandatory product, harness or not-run failures. The remaining external blocker is the absence of a trusted Authenticode signing certificate.
+Version **1.0.15** is a targeted patch built on the 1.0.13 / 1.0.14 Production Stable line. It introduces the Warm Play startup path for cold preview playback and two preview UI refinements. The patch passed its targeted QA scope; the complete Final Release Gate and full release-wide test suites were **not rerun** for 1.0.15.
+
+The 1.0.13 and 1.0.14 builds remain unchanged and preserved as separate releases. The 1.0.15 binaries are unsigned because a trusted Authenticode certificate is not available.
 
 ### What is included
 
@@ -66,27 +68,48 @@ Version **1.0.13** passed the final release gate reported for this build. The re
 - **Export controls:** configure output format, codec, resolution and quality.
 - **High-resolution workflows:** 4K projects and 60 FPS workflows, subject to media format, codec and hardware limitations.
 
-### 1.0.13 quality and stability
+### What's new in 1.0.15
 
-The supplied 1.0.13 release report records:
+#### Warm Play — cold-cache startup
+
+- On cold Play, preview-cache work is held before playback clocks start: new cache tasks are blocked, active FFmpeg/ART workers are cancelled, and the hold waits for their full shutdown.
+- The live playback path pre-rolls the first frame of visible video layers while the playhead remains frozen. Playback clocks commit from that same playhead after the first presented frames are ready, with a bounded startup gate.
+- The current frame remains visible during preparation. There is no cache-wait spinner or black-frame transition.
+- Cache remains stopped during cold live playback and resumes after pause. If a ready cached chunk already covers the playhead, the immediate cached-play path is preserved.
+- The soak harness was corrected to enable preview cache explicitly and verify that cache data was actually generated.
+
+#### Preview UI refinements
+
+- The lower preview-quality control is now an eye icon only. Clicking it opens the existing Full / Draft / Auto menu, with the active mode indicated. The upper quality control is unchanged.
+- The “Export” label has been optically aligned with its icon using a dedicated style; the shared button styling was not changed.
+
+### 1.0.15 targeted QA results
 
 | Verification area | Result |
 |---|---:|
-| Final release gate | 15/16 PASS |
-| Mandatory release failures | 0 |
-| Self-test | 23/23 PASS |
-| Reverse compatibility matrix | 121/121 PASS |
-| Lead regression checks | 15/15 PASS |
-| Safe installer end-to-end | 43/43 PASS |
-| Installed-app smoke test | 19 steps / 137 checks |
-| Normal 30-minute soak | PASS, 38/38 |
-| Stress soak | PASS, 21/21 |
+| Source manifest | 47/47 PASS |
+| Cold-start regression | 20/20 PASS |
+| Cold starts tested | 24 |
+| Startup dropped frames | 0 / 24 |
+| Cache workers active during cold Play | 0 in all 12 cache-ON starts |
+| Cache resumed after pause | 12/12 |
+| Startup gate latency | p50 144.1 ms · p95 163.2 ms · max 163.3 ms |
+| Warm cached Play | 5/5 PASS; overlay drops 0; coverage 1.0 |
+| Final UI checks | 13/13 PASS |
+| Full UI matrix | 245/245 PASS |
+| Packaged application smoke | 19 steps / 137 checks PASS |
 
-The report also records zero dropped frames in steady-state playback probes. Cold-cache startup showed 4 isolated dropped frames across 36 startup runs, so cold-start playback remains an active optimisation area. Those warm-up events are not excluded from the reported observations.
+The 24 cold-start checks covered four scenarios (compat-12s, autosave-288s, mixed-formats-9s and heavy-47s), with cache ON/OFF and both immediate and normal Play timing.
 
-Lossy export is evaluated against an explicit visual-quality contract rather than requiring byte-identical frames. The 1.0.13 report records minimum SSIM 0.993617, VMAF 97.4616 and PSNR 46.5812 dB for the tested lossy-export set.
+**Important correction to the 1.0.13 evidence:** the 1.0.13 soak harness had set `INICAT_PREVIEW_CACHE='0'`; its reported “cold-cache” probes therefore ran with preview cache disabled (zero cache-state bytes and zero cache display coverage). The four isolated drops recorded there were cache-OFF live starts, not cold starts competing with an active preview cache. The original 1.0.13 evidence has not been rewritten; this correction is documented as an erratum in the 1.0.15 report.
 
-These figures describe the documented test environment and test cases; they are not a guarantee that every media file or hardware configuration will behave identically.
+### Known playback qualification
+
+The 1.0.15 targeted tests recorded four isolated drops at transition seams in two mixed-format runs, outside the startup measurement window. Similar seam drops were reproduced on the 1.0.14 baseline. This patch does **not** claim zero dropped frames throughout every playback sample; it demonstrates zero startup drops in the tested cold-start matrix and no active cache workers during cold Play.
+
+The complete quality-lab, lead and reverse suites, native diagnostics, 30-minute soak, installer E2E and full Final Release Gate were **not rerun** for 1.0.15. These results are targeted patch QA, not a replacement for the broader 1.0.13 release acceptance evidence.
+
+All figures describe the recorded test cases and environment; they are not a guarantee for every media file or hardware configuration.
 
 ## Download
 
@@ -99,11 +122,11 @@ Always use the files attached to the latest release. Verify downloaded binaries 
 
 ### Windows security notice
 
-The 1.0.13 binaries are not signed with a trusted Authenticode certificate. Windows SmartScreen may therefore display an **Unknown publisher** warning. This is a signing/trust limitation, not a statement that the application has been independently security-audited. Check the release's SHA-256 manifest before running downloaded files.
+The 1.0.15 binaries are not signed with a trusted Authenticode certificate. Windows SmartScreen may therefore display an **Unknown publisher** warning. This is a signing/trust limitation, not a statement that the application has been independently security-audited. Check the release's SHA-256 manifest before running downloaded files.
 
 ## Known limitations
 
-The following limitations are documented for the 1.0.13 release:
+The following limitations are documented for the 1.0.13 baseline and remain applicable unless a later release note explicitly says otherwise:
 
 - **Code signing:** no trusted Authenticode certificate; SmartScreen may show Unknown publisher.
 - **Media relinking:** project media references use absolute paths; moving source files or drives may require restoring the original paths.
