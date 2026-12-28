@@ -16,8 +16,8 @@ No subscription · No paywall · No paid activation
   <a href="https://github.com/joinauro/iniCat/releases">
     <img alt="Windows x64" src="https://img.shields.io/badge/WINDOWS-x64-2675d8?style=for-the-badge&logo=windows&logoColor=white">
   </a>
-  <a href="https://github.com/joinauro/iniCat/releases">
-    <img alt="Version 1.0.15" src="https://img.shields.io/badge/VERSION-1.0.15-6c63ff?style=for-the-badge">
+  <a href="https://github.com/joinauro/iniCat/releases/tag/v1.0.19">
+    <img alt="Version 1.0.19" src="https://img.shields.io/badge/VERSION-1.0.19-6c63ff?style=for-the-badge">
   </a>
   <a href="LICENSE">
     <img alt="Proprietary Freeware" src="https://img.shields.io/badge/LICENSE-PROPRIETARY%20FREEWARE-2ea44f?style=for-the-badge">
@@ -34,7 +34,7 @@ No subscription · No paywall · No paid activation
   </a>
 </p>
 
-[Official website](https://inicat.pro/) · [Latest release](https://github.com/joinauro/iniCat/releases) · [All releases](https://github.com/joinauro/iniCat/releases) · [License](LICENSE) · [Report an issue](https://github.com/joinauro/iniCat/issues)
+[Official website](https://inicat.pro/) · [Latest release](https://github.com/joinauro/iniCat/releases/latest) · [All releases](https://github.com/joinauro/iniCat/releases) · [License](LICENSE) · [Report an issue](https://github.com/joinauro/iniCat/issues)
 
 </div>
 
@@ -50,7 +50,48 @@ The official application is free for personal and commercial use, including clie
 
 **Website:** [https://inicat.pro/](https://inicat.pro/)
 
-## Current release: 1.0.15
+## Current release: 1.0.19
+
+**Latest release · Windows x64 · Installer + Portable**
+
+Version **1.0.19** is the latest published Windows x64 release of iniCat. The GitHub release provides two ready-to-use application builds: a standard installer and a portable executable.
+
+The application remains free for personal and commercial use. No subscription, paid activation or feature paywall is required.
+
+**[View v1.0.19 release notes](https://github.com/joinauro/iniCat/releases/tag/v1.0.19)**
+
+### Downloads
+
+| Build | Description | Download |
+|---|---|---|
+| Installer | Standard Windows installation | [iniCat-1.0.19-x64.exe](https://github.com/joinauro/iniCat/releases/download/v1.0.19/iniCat-1.0.19-x64.exe) |
+| Portable | Run without a conventional installation | [iniCat-1.0.19-portable.exe](https://github.com/joinauro/iniCat/releases/download/v1.0.19/iniCat-1.0.19-portable.exe) |
+
+### SHA-256 checksums
+
+Verify the downloaded files before running them.
+
+| File | SHA-256 |
+|---|---|
+| **iniCat-1.0.19-x64.exe** | **ff56e7363e27a1232023b9ebd190994f3a5d5bc84fbba51ec0f61391b7f0af3a** |
+| **iniCat-1.0.19-portable.exe** | **e11d76f916f9fd99df2b39f605f4a3b9e716ea1f6fcd0976d46a79c8f02e7f71** |
+
+These SHA-256 values are taken from the published GitHub release asset metadata. The release currently contains the two application executables listed above.
+
+### What's included
+
+- **Multi-layer editing:** combine video, visual and audio elements on a timeline.
+- **Transition engine:** 80 transitions, including ART effects.
+- **Live ART preview:** inspect ART transitions while scrubbing the timeline.
+- **Adaptive preview quality:** Full, Draft and Auto modes.
+- **Audio workflow:** edit and mix audio alongside video.
+- **Export controls:** configure output format, codec, resolution and quality.
+- **High-resolution workflows:** 4K projects and 60 FPS workflows, subject to media format, codec and hardware limitations.
+
+<details>
+<summary>Previous release validation and notes — 1.0.15</summary>
+
+## Previous release: 1.0.15
 
 **Latest patch · Windows x64 · Unsigned · Targeted patch QA PASS**
 
@@ -111,18 +152,20 @@ The complete quality-lab, lead and reverse suites, native diagnostics, 30-minute
 
 All figures describe the recorded test cases and environment; they are not a guarantee for every media file or hardware configuration.
 
+</details>
+
 ## Download
 
-Get the current Windows x64 installer or portable build from the **[GitHub Releases page](https://github.com/joinauro/iniCat/releases)**.
+Download the current Windows x64 builds directly:
 
-- **Installer:** recommended for a conventional per-user installation.
-- **Portable:** run the portable executable without a conventional installation.
+- **[Download Installer](https://github.com/joinauro/iniCat/releases/download/v1.0.19/iniCat-1.0.19-x64.exe)** — standard installation.
+- **[Download Portable](https://github.com/joinauro/iniCat/releases/download/v1.0.19/iniCat-1.0.19-portable.exe)** — run without a conventional installation.
 
-Always use the files attached to the latest release. Verify downloaded binaries against the SHA-256 manifest attached to that same release.
+Verify each download using the SHA-256 values listed in the [v1.0.19 release section](https://github.com/joinauro/iniCat/releases/tag/v1.0.19). For future versions, use the [latest release page](https://github.com/joinauro/iniCat/releases/latest).
 
 ### Windows security notice
 
-The 1.0.15 binaries are not signed with a trusted Authenticode certificate. Windows SmartScreen may therefore display an **Unknown publisher** warning. This is a signing/trust limitation, not a statement that the application has been independently security-audited. Check the release's SHA-256 manifest before running downloaded files.
+The v1.0.19 release metadata does not specify the Authenticode signing status of the binaries. Check the file properties in Windows before running the application; SmartScreen warnings may appear when Windows cannot establish publisher reputation. Verify the SHA-256 checksum against the values published above.
 
 ## Known limitations
 
