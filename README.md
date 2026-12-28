@@ -13,7 +13,7 @@
 No subscription · No paywall · No paid activation
 
 <p>
-  <a href="https://github.com/joinauro/iniCat/releases">
+  <a href="https://github.com/joinauro/iniCat/releases/latest">
     <img alt="Windows x64" src="https://img.shields.io/badge/WINDOWS-x64-2675d8?style=for-the-badge&logo=windows&logoColor=white">
   </a>
   <a href="https://github.com/joinauro/iniCat/releases/tag/v1.0.19">
@@ -29,7 +29,7 @@ No subscription · No paywall · No paid activation
     <img alt="Official website" src="https://img.shields.io/badge/EXPLORE-inicat.pro-6c63ff?style=for-the-badge">
   </a>
   &nbsp;
-  <a href="https://github.com/joinauro/iniCat/releases">
+  <a href="https://github.com/joinauro/iniCat/releases/latest">
     <img alt="Download iniCat" src="https://img.shields.io/badge/DOWNLOAD-WINDOWS%20x64-1769aa?style=for-the-badge">
   </a>
 </p>
