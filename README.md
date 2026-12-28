@@ -233,6 +233,6 @@ Third-party software is governed by its own licences. See the corresponding sour
 
 © 2026 Lyashko A.V. / Ляшко Андрей Викторович. All rights reserved.
 
-[Official Website](https://inicat.pro/) · [Latest Release](https://github.com/joinauro/iniCat/releases) · [Licence](LICENSE)
+[Official Website](https://inicat.pro/) · [Latest Release](https://github.com/joinauro/iniCat/releases/latest) · [Licence](LICENSE)
 
 </div>
