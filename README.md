@@ -16,8 +16,8 @@ No subscription · No paywall · No paid activation
   <a href="https://github.com/joinauro/iniCat/releases/latest">
     <img alt="Windows x64" src="https://img.shields.io/badge/WINDOWS-x64-2675d8?style=for-the-badge&logo=windows&logoColor=white">
   </a>
-  <a href="https://github.com/joinauro/iniCat/releases/tag/v1.0.19">
-    <img alt="Version 1.0.19" src="https://img.shields.io/badge/VERSION-1.0.19-6c63ff?style=for-the-badge">
+  <a href="https://github.com/joinauro/iniCat/releases/tag/v2.0.0.37">
+    <img alt="Version 2.0.0.37" src="https://img.shields.io/badge/VERSION-2.0.0.37-6c63ff?style=for-the-badge">
   </a>
   <a href="LICENSE">
     <img alt="Proprietary Freeware" src="https://img.shields.io/badge/LICENSE-PROPRIETARY%20FREEWARE-2ea44f?style=for-the-badge">
@@ -50,22 +50,22 @@ The official application is free for personal and commercial use, including clie
 
 **Website:** [https://inicat.pro/](https://inicat.pro/)
 
-## Current release: 1.0.19
+## Current release: 2.0.0.37
 
 **Latest release · Windows x64 · Installer + Portable**
 
-Version **1.0.19** is the latest published Windows x64 release of iniCat. The GitHub release provides two ready-to-use application builds: a standard installer and a portable executable.
+Version **2.0.0.37** is the current release of iniCat for Windows x64. The GitHub release provides two ready-to-use application builds: a standard installer and a portable executable.
 
 The application remains free for personal and commercial use. No subscription, paid activation or feature paywall is required.
 
-**[View v1.0.19 release notes](https://github.com/joinauro/iniCat/releases/tag/v1.0.19)**
+**[View v2.0.0.37 release notes](https://github.com/joinauro/iniCat/releases/tag/v2.0.0.37)**
 
 ### Downloads
 
 | Build | Description | Download |
 |---|---|---|
-| Installer | Standard Windows installation | [iniCat-1.0.19-x64.exe](https://github.com/joinauro/iniCat/releases/download/v1.0.19/iniCat-1.0.19-x64.exe) |
-| Portable | Run without a conventional installation | [iniCat-1.0.19-portable.exe](https://github.com/joinauro/iniCat/releases/download/v1.0.19/iniCat-1.0.19-portable.exe) |
+| Installer | Standard Windows installation | [iniCat-2.0.0.37-x64.exe](https://github.com/joinauro/iniCat/releases/download/v2.0.0.37/iniCat-1.0.19-x64.exe) |
+| Portable | Run without a conventional installation | [iniCat-2.0.0.37-portable.exe](https://github.com/joinauro/iniCat/releases/download/v1.0.19/iniCat-1.0.19-portable.exe) |
 
 ### SHA-256 checksums
 
@@ -76,7 +76,7 @@ Verify the downloaded files before running them.
 | **iniCat-1.0.19-x64.exe** | **ff56e7363e27a1232023b9ebd190994f3a5d5bc84fbba51ec0f61391b7f0af3a** |
 | **iniCat-1.0.19-portable.exe** | **e11d76f916f9fd99df2b39f605f4a3b9e716ea1f6fcd0976d46a79c8f02e7f71** |
 
-These SHA-256 values are taken from the published GitHub release asset metadata. The release currently contains the two application executables listed above.
+The release package contains the standard installer and portable executable. Verify the SHA-256 values published alongside the release assets before running downloaded files.
 
 ### What's included
 
@@ -166,6 +166,10 @@ Verify each download using the SHA-256 values listed in the [v1.0.19 release sec
 ### Windows security notice
 
 The v1.0.19 release metadata does not specify the Authenticode signing status of the binaries. Check the file properties in Windows before running the application; SmartScreen warnings may appear when Windows cannot establish publisher reputation. Verify the SHA-256 checksum against the values published above.
+
+## Release history
+
+See the detailed, version-by-version [CHANGELOG](CHANGELOG.md) for fixes, improvements and validation results from the 2.0.0 release line.
 
 ## Known limitations
 
